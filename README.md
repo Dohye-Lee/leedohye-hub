@@ -1,7 +1,7 @@
 # 이도혜 퍼스널 브랜딩 허브
 
 AI 전문강사 이도혜(한국AI콘텐츠연구소 · 한콘연 대표)의 공개 활동을 한곳에 모은 정적 웹사이트입니다.
-`https://leedohye-hub.vercel.app`
+`https://hub.leedohye.com` (Vercel 프로젝트: `leedohye-hub`, 기본 도메인 `https://leedohye-hub.vercel.app`)
 
 ## 구성
 
