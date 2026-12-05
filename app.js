@@ -88,9 +88,9 @@
         subs: [{ a: -66, label: 'AI 콘텐츠' }] },
       { id: 'youtube',  label: '유튜브',      value: '4만+',    angle: -35, r: 150, color: 'red',    href: '#videos',
         subs: [{ a: -12, label: '법령 MCP' }] },
-      { id: 'cafe',     label: '네이버 카페', value: '33,480+', angle: 8,   r: 150, color: 'green',  href: '#columns',
+      { id: 'cafe',     label: '네이버 카페', value: '33,480+', angle: 8,   r: 150, color: 'green',  href: '#columns', big: true,
         subs: [{ a: 30, label: '모두의 AI' }] },
-      { id: 'media',    label: '방송·언론',   value: 'YTN·BBS', angle: 50,  r: 150, color: 'blue',   href: '#media',
+      { id: 'media',    label: '방송·언론',   value: 'YTN·BBS', angle: 50,  r: 150, color: 'blue',   href: '#media', big: true,
         subs: [{ a: 78, label: '황금나침반' }] },
       { id: 'career',   label: '경력·활동',   value: '대표',      angle: 130, r: 150, color: 'purple', href: '#career',
         subs: [{ a: 152, label: 'AI 강사 양성' }] },
@@ -185,17 +185,18 @@
         'aria-label': node.label + ' ' + node.value + ' — ' + node.label + ' 섹션으로 이동'
       });
 
-      var halo = el('circle', { cx: p.x, cy: p.y, r: 44, fill: color, 'class': 'halo' });
-      var ring = el('circle', { cx: p.x, cy: p.y, r: 27, stroke: color, 'class': 'ring' });
+      var R = node.big ? 35 : 29;
+      var halo = el('circle', { cx: p.x, cy: p.y, r: R + 17, fill: color, 'class': 'halo' });
+      var ring = el('circle', { cx: p.x, cy: p.y, r: R, stroke: color, 'class': 'ring' });
       var val = el('text', {
         x: p.x, y: p.y + 1, 'text-anchor': 'middle', 'class': 'o-val', 'dominant-baseline': 'middle'
       });
       val.textContent = node.value;
       var L = node.value.length;
-      val.style.fontSize = L <= 4 ? '15.5px' : (L <= 6 ? '13px' : '11px');
+      val.style.fontSize = L <= 4 ? '15.5px' : (L <= 6 ? '13.5px' : '12px');
 
       var lab = el('text', {
-        x: p.x, y: p.y + 44, 'text-anchor': 'middle', 'class': 'o-lab'
+        x: p.x, y: p.y + R + 16, 'text-anchor': 'middle', 'class': 'o-lab'
       });
       lab.textContent = node.label;
 
