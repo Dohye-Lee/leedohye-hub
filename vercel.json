@@ -1,9 +1,9 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "leedohye-hub.vercel.app" }],
-      "destination": "https://hub.leedohye.com/:path*",
+      "destination": "https://hub.leedohye.com/$1",
       "permanent": true
     }
   ]
