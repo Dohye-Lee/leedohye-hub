@@ -20,7 +20,7 @@ AI 전문강사 이도혜(한국AI콘텐츠연구소 · 한콘연 대표)의 공
 - **프로필·저서·프로그램** — [leedohye.com](https://leedohye.com) (프로필 `/28`, 방송·언론 `/25`)
 - **저서 27권** — 2023년 7권 · 2024년 17권 · 2026년 3권 (공식 프로필 표기)
   - 『AI로 10배 빠르게 일하는 법』, 『초보도 바로 되는 AI 콘텐츠』 — 예스24
-- **유튜브** — [@이도혜ai](https://www.youtube.com/@이도혜ai) 최신 영상 4편(썸네일·제목·링크)
+- **유튜브** — [@이도혜ai](https://www.youtube.com/@이도혜ai) (채널 ID `UCWOyWT0vXHyEwOhfwvilwgg`) 최신 영상 4편(썸네일·제목·링크). 채널명은 ‘AI강사 이도혜 | 오늘 배워, 바로 쓰는 AI’
 - **네이버 카페** — [cafe.naver.com/gptdohye](https://cafe.naver.com/gptdohye) 최근 글 4편
 - **티스토리** — [gptdohye.tistory.com](https://gptdohye.tistory.com) 최근 글 4편
 - **방송·언론** — YTN 사이언스 『황금나침반』, BBS 불교방송, 한국잡월드 인터뷰, 유리스마TV
